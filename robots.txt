@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://malsdrivingschool.github.io/mals-driving-school/sitemap.xml
